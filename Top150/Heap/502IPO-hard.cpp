@@ -8,7 +8,7 @@ public:
             projects[i] = {capital[i],profits[i]};
         }
         sort(projects.begin(), projects.end());
-        int i = 0;
+        int i = 0;      // i is only increasing, so each item is pushed once
         priority_queue<int> maximizeCapital;
         while(k--){
             while(i<n && projects[i].first <= w){
