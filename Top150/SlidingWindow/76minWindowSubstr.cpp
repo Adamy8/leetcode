@@ -1,4 +1,5 @@
 //hard, same w 30, hashtable + slidingwindow
+// O(n+m) time, O(1) space lol since the input is limited to 52 char(upper/lower letter)
 class Solution {
 public:
     string minWindow(string s, string t) {
