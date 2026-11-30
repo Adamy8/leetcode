@@ -26,3 +26,5 @@ public:
         return pq.top();
     }
 };
+// Time: O(n log k)
+// Space: O(k).
